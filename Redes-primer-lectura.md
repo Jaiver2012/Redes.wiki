@@ -125,6 +125,7 @@ Modelo de referencia OSI se ha convertido en un estándar internacional para con
 **Nombre de dominio:** Nombre único que identifica a un sitio web
 Puerto: es una interfaz que permite comunicarse con un programa a través de una red.
 
-
-
+**BIBLIOGRAFÍA**
+Arboleda, L.(2012). Programación en Red con Java
+Harold, E (2004) Java network programming O´Reilly
 
