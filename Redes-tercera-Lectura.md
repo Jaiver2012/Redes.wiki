@@ -1,27 +1,27 @@
-Redes lectura 3
 
-Direcciones IP
+
+**Direcciones IP**
 Instalar todos los dispositivos físicos, protocolos y aplicaciones es solo el primer paso del proceso de comunicación. 
 El segundo problema es garantizar la adecuada comunicación de cada equipo presente en esta hay que identificar todos los equipos presentes. Porque cuando un equipo quiere enviar algo a otro equipo debe saber quién es este y viceversa, para lograr estos surge la dirección IP.
 
-Dirección IP: permite identificar de manera única cada equipo que está en la red y también permite localizarlo dentro de esta red.
+**Dirección IP:** permite identificar de manera única cada equipo que está en la red y también permite localizarlo dentro de esta red.
 Una vez se identifica el emisor y receptor, se debe determinar en qué forma se van a enviar los mensajes, y que ruta deben seguir, ya que estos equipos pueden estar en la misma red o en distintas, y sabiendo que hay diversos caminos entre ambos.
 Proceso de enrutamiento: consiste en definir por qué camino se van a comunicar dos equipos, para lograr el proceso de enrutamiento, se debe utilizar protocolos de red, como IP  para enviar datagramas.
 La clase InetAddress, se utiliza para todo el manejo de las direcciones IP.
 
-DIRECCIONAMIENTO EN INTERNET
+**DIRECCIONAMIENTO EN INTERNET**
 La dirección de internet, conocida como numero IP o dirección IP, es única en el mundo y sirve para identificar un equipo en la red. Este numero IP tener un formato uniforme.
 
-Cada dirección IP define:
+**Cada dirección IP define:**
 1.	La identificación de la red: define a los sistemas que están ubicados en el mismo segmento físico
 2.	La identificación del host dentro de la misma: identifica el servidor o enrutador dentro del segmento
                Dirección IP = f(Red,Host)
 -	El protocolo IP V4 es la mas usada en las organizaciones, LA IP tiene 32 bits, que se distribuyen en octetos, cada octeto tiene su equivalente decimal que es un numero entre 0 y 255 y se separa por puntos, lo cual se llama “notación por punto” EJ: 200.3.192.127
 
 
-Clases de direcciones IP
--	Esquema de direccionamiento classful: Era el esquema sobre el cual estaba basado el manejo de direcciones IP años atrás, el cual agrupaba las direcciones en 5 clases, donde la parte que identificaba la red y la que identificaba los host eran de tamaño fijo, pero por el crecimiento de internet queda obsoleto, y se hace el cambio a Esquema de direccionamiento Classless donde ya no manejan tamaño fijos en las porciones de red y de host en las direcciones IP, si no que se utiliza un prefijo de red.
-Prefijo de red: permite identificar cuantos bits de la dirección corresponden  a la identificación de la red.
+**Clases de direcciones IP**
+-	**Esquema de direccionamiento classful:** Era el esquema sobre el cual estaba basado el manejo de direcciones IP años atrás, el cual agrupaba las direcciones en 5 clases, donde la parte que identificaba la red y la que identificaba los host eran de tamaño fijo, pero por el crecimiento de internet queda obsoleto, y se hace el cambio a Esquema de direccionamiento Classless donde ya no manejan tamaño fijos en las porciones de red y de host en las direcciones IP, si no que se utiliza un prefijo de red.
+**Prefijo de red:** permite identificar cuantos bits de la dirección corresponden  a la identificación de la red.
 
 Direcciones classful
 Se divide en 2 partes:
@@ -51,7 +51,10 @@ Mascara de red: para identificar cuales equipos se encuentran dentro de la misma
 Sus 4 primero bits son 1110 y se utilizan para comunicaciones multicast, que consiste en enviar un mensaje desde un host hacia un grupo de host de la red, con una dirección que los identifica como grupo.
 5.	Direcciones clase E:
 Sus primeros 4 bits son 1111 y su fin es netamente experimentales, no para uso general.
-LIMITACIONES DE DIRECCIONAMIENTO
+
+
+**LIMITACIONES DE DIRECCIONAMIENTO**
+
 En un principio se pensó que el espacio de direcciones era aparentemente ilimitado y se asignaron estos recursos deliberadamente provocando que quedaran mal repartidos, en cuanto se decidió estandarizar el espacio de direcciones a 32 bits provoco que solo se tuvieran 4.294.967.296 direcciones IP disponibles, este espacio está mal repartido y es limitado para el # de redes existentes. Para soportar un espacio de direcciones ligeramente más grande, sería un incremento exponencial en el número de direcciones, eliminando la escasez actual.
 Medidas para manejar el problema de escasez:
 1.	Crear un sub-espacio de direcciones IP
@@ -62,7 +65,7 @@ Estas medidas origino el cambio a Classless
 Direcciones Classles
 Aquí no se habla de campo de red y campo de subred, sino solo del prefijo de red y campo de host, no se habla de mascara de subred sino de longitud de prefijo o mascara de prefijo.
 
-Dirección de loopback
+**Dirección de loopback**
 La mayoría de implementaciones TCP/IP soportan un tipo de interfaz llamada Interfaz de loopback, esta se encuentra en un bloque reservado entre 127.0.0.0 y  127.255.255.254, aunque son una convención, la mayoría utilizan 127.0.0.1 para esta interfaz, la cual se llama localhost. Un datagrama enviado a la dirección loopback no llega a la red física, solo es para comprobar el funcionamiento de IP en un equipo local.
 DNS: DOMAIN NAME SYSTEM
 
@@ -72,13 +75,13 @@ Esto funciono con pocos equipos, pero con el crecimiento se presentaron inconven
 -	Era necesario actualizarlo más de una vez al día
 -	Era difícil controlar que un equipo tuviera el mismo nombre en toda la red
 Por eso se creó DNS
-¿QUÉ ES EL DNS?
+**¿QUÉ ES EL DNS?**
  El sistema de nombres de dominios(DNS) se creo en 1984.
 Permite a los usuarios usar nombres jerárquicos sencillos para comunicarse con otros equipos, en vez de memorizar y usar sus direcciones IP
 Aplicaciones como browser, servidores de web, FTP y telnet utilizan DNS.
 Es una base de datos distribuida que proporciona un sistema jerarquico de nombres para identificar equipos en internet.
 
-¿CÓMO TRABAJA DNS?
+**¿CÓMO TRABAJA DNS?**
 El DNS utiliza 3 componentes principales:
 1.	Resolutores
 2.	Servidores de nombres
@@ -91,27 +94,27 @@ Name server->aplicación->transporte->red->enlace
 
 Las direcciones de internet y los nombre asociados a ellas se encuentran organizados jerárquicamente en una serie de servidores, así un equipo puede conocer directamente la relación entre una IP y su nombre, bien sea por si mismo o preguntando a algún servidor cercano, para otro nombres tendría que pedirle información a un servidor DNS local, si ese servidor no la conoce tiene que ir a un sitio remoto, y asi hasta llegar al servidor raíz llamado internic
 
-Nombres de dominios
+**Nombres de dominios**
 cada dominio tiene un nombre y puede tener subdominios.
 Cada subdominio debe tener un nombre único dentro de su dominio padre, lo cual asegura que se único dentro del espacio de nombres del DNS
 
 Los nombres del dominio DNS tiene su ruta de ubicación en el árbol, empiza por el monbre del nodo, hasta la raíz la cual se representa por un punto, este punto final puede o no especificarse, estos nombres se conocen como Full Qualified Domain Names EJ: ICESI.EDU.CO.
 Estructura básica de un nombre DNS: nombreComputador.DominioDNS
 
-JERARQUIA DNS
+**JERARQUIA DNS**
 1.	DOMINIO RAIZ(ROOT): Es el nodo origen de toda la jerquia DNS, antes lo manejaba EE.UU y ahora el consorcio InterNIC
 2.	DOMINIO DE ALTO NIVEL: agrupan las organizaciones dependiendo el tipo de servicios que ofrecen, los mas utilizados: .com, .net.org,.gov,.edu,.mil
 .com, .net y .org-> los administran “network solutions”
 en este nivel están: .co, .us, .ca, .es
 cuando una empresa obtiene un DNS, su nombre queda en alguno de estos TLD(top level domain)
 
-MANEJO DE DIRECCIONES IP Y NOMBRES DNS CON JAVA: CLASE INETADDRESS
+**MANEJO DE DIRECCIONES IP Y NOMBRES DNS CON JAVA:** CLASE INETADDRESS
 Esta clase encapsula direcciones IP y nombre de dominio DNS de estas direcciones. 
 Proporciona un acceso neutro a las direcciones IP, lo que significa que quien utiliza un objeto de esta clase solo debe saber que ese objeto hace referencia a la ubicación de un objeto dentro de la red.
 La ventaja de usar esta clase es que encapsula la estructura interna de las direcciones IP, por lo que no se debe preocupar si es classful o classless, o si es IPV4 O IPV6, porque eso corresponde a la clase interna del API DE JAVA
 Esta clase no permite acceder al contenido existente en tal equipo.
 
-FACTORY METHODS(CONSTRUCTORES)
+**FACTORY METHODS(CONSTRUCTORES)**
 Las instancias de la clase InetAddress no se crea con los constructores de la clase, sino utilizando los Factory methods disponibles de la clase.
 
 “métodos de fabrica”-> son métodos estáticos, que devuelven una instancia de esa clase.
@@ -120,7 +123,7 @@ Los siguientes métodos devuelven una instancia de la clase
 2.	Static InetAddress getByName(String host) throws UnknownHostException-> devuelve un objeto para el host especificado. El hostpuede especificarse por su nombre o dirección IP 
 3.	Static inetaddress[] getAllByName(string host) throws UnknownHostException-> devuelve el arreglo de objetos correspondiente a cada dirección IP conocidas por el nombre host especificado.
 
-INSTROSPECCION: METODOS DE INSTANCIA
+**INSTROSPECCION: METODOS DE INSTANCIA**
 Esta clase tiene métodos no estáticos, que se pueden utilizar sobre los objetos devueltos por los métodos que se acaban de mencionar:
 1.	Byte[] getAdrress(): devuelve un arreglo de bytes correspondientes a la dirección IP representada por el objeto InetAddress, en IPV4 son solo 4 bytes
 2.	String getHotName(): devuelve el nombre del host representado por el objeto InetAddress. Si este no se conoce se busca con el DNS.
@@ -128,7 +131,7 @@ Esta clase tiene métodos no estáticos, que se pueden utilizar sobre los objeto
 4.	Boolean isMulticastAddress(): permite conocer si representa una dirección IP multicast clase D.
 5.	String toString(): devuelve la cadena que tiene el nombre del nodo y la dirección IP.
 6.	Boolean equals(Object other): devuelve true si el objeto sobre el que se invoca tiene la misma dirección IP que el especificado por parámetro
-Excepciones
+**Excepciones**
 1.	unknwnHostException: indica que el ost no pudo identificarse satisfactoriamente.
 2.	securityExceeption: se lanza si el security manager no permite una operación especifica
 
