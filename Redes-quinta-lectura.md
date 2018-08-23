@@ -62,7 +62,8 @@ Se usa en ambientes pequeños, por el buen desempeño, pero no se puede empezar 
 **Ventaja:** El cliente no debe entender el idioma del servidor, los cambios en back-end no afectan la presentación de los clientes
 
 **Desventajas:** Se debe administrar el tráfico de red.
-Arquitectura de N-niveles: En esta arquitectura los servicios que necesita el cliente no están en un solo servidor, sino en diferentes, los cuales se pueden contactar directamente por el cliente o por otro servidor que funciona como intermediario, el cual se convierte en cliente cuando hace de intermediario, se pueden manejar diversos niveles, aunque el usuario solo se conecta con un solo servidor.
+
+**Arquitectura de N-niveles:** En esta arquitectura los servicios que necesita el cliente no están en un solo servidor, sino en diferentes, los cuales se pueden contactar directamente por el cliente o por otro servidor que funciona como intermediario, el cual se convierte en cliente cuando hace de intermediario, se pueden manejar diversos niveles, aunque el usuario solo se conecta con un solo servidor.
 Cada nivel aquí funciona como un cliente/Servidor de 2 niveles.
 
 **Ventajas y desventajas de cliente/servidor**
