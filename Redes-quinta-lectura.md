@@ -1,4 +1,4 @@
-                                                       **Cliente/servidor**
+                                                       **Cliente / servidor**
 
 Cuando se identifican los equipos en la red, hay formas de que estos intercambien información, esto se logra por los niveles de red y transporte (estos garantizan la ruta entre emisor y receptor), estos no se preocupa de los protocolos sino de como utilizarlos para establecer una conversación entre 2 o más equipos de red.
 
