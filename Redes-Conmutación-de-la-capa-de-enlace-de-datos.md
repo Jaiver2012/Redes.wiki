@@ -1,4 +1,4 @@
-                                                      **Usos de los puentes**
+# Usos de los puentes
 
 Suponiendo el caso  de una universidad donde cada departamento puede tener su propia red Lan, debido a que no les importa lo que hagan los distintos departamento, sin embargo en algún momento va a surgir la necesidad de que estas redes interactúan y aquí es donde entran los puentes.
 En cuanto a costo es más económico tener redes Lan en distintos edificios y conectarlas mediante puentes y fibra óptica, que tener todos los cables a un switch central, por otro lado una red con cables muy largos no funcionaría por la atenuación de la señal, la solución a esto es dividir la red Lan y conectarlos con puentes.
